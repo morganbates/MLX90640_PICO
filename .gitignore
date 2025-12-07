@@ -1,0 +1,18 @@
+# Build directory
+build/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Saved frames from viewer
+mlx90640_frame_*.csv
+mlx90640_frame_*.png
+
+# PDFs (large documentation files)
+*.pdf
